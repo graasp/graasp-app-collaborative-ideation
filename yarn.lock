@@ -11758,9 +11758,9 @@ __metadata:
   linkType: hard
 
 "loro-crdt@npm:^1.3.5":
-  version: 1.8.2
-  resolution: "loro-crdt@npm:1.8.2"
-  checksum: 10/204c7a1a72d2000623cfebe2ccdd302f8b7e36aa67711af0d9b4db3013d0cedf860c40232407d4b955bf798da1e92d83750d887d370335c4452384c0e5cb9e85
+  version: 1.20.0
+  resolution: "loro-crdt@npm:1.20.0"
+  checksum: 10/f34401009d219f9219087d9bafb0c2dea547841e5149c7d8cf2e4f9a3d152270b41f303a88b5f536cc98b8b873491377a63e30d146a5e55af5faaf144ccf8a23
   languageName: node
   linkType: hard
 
